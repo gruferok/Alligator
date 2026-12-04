@@ -1,0 +1,9 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Strict ACL capabilities for Alligator desktop client",
+  "windows": ["main"],
+  "permissions": [
+    "core:default"
+  ]
+}

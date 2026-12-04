@@ -1,0 +1,5 @@
+{
+  "name": "Alligator — Архитектурное ревью и база знаний",
+  "description": "Сводное ревью исследований 30 open-source мессенджеров, RTC, E2EE, P2P, поиска и desktop-фреймворков (Этапы 1–6) для проектирования Discord-analog.",
+  "requestFramePermissions": []
+}

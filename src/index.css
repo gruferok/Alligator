@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root,
+.theme-obsidian {
+  --bg-rail: #111214;
+  --bg-sidebar: #1a1b1e;
+  --bg-main: #232428;
+  --bg-elevated: #2b2d31;
+  --bg-hover: #313338;
+  --bg-input: #1e1f22;
+  --text-primary: #f2f3f5;
+  --text-secondary: #b5bac1;
+  --text-muted: #80848e;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --accent: #22c55e;
+}
+
+.theme-amoled {
+  --bg-rail: #000000;
+  --bg-sidebar: #09090b;
+  --bg-main: #0f0f12;
+  --bg-elevated: #18181b;
+  --bg-hover: #222226;
+  --bg-input: #141418;
+  --text-primary: #fafafa;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+  --border-subtle: rgba(255, 255, 255, 0.09);
+  --accent: #3b82f6;
+}
+
+.theme-alligator {
+  --bg-rail: #0a1410;
+  --bg-sidebar: #0f1d17;
+  --bg-main: #14241d;
+  --bg-elevated: #1a2e25;
+  --bg-hover: #21382d;
+  --bg-input: #0e1a15;
+  --text-primary: #eef6f1;
+  --text-secondary: #a7c4b5;
+  --text-muted: #6e9481;
+  --border-subtle: rgba(167, 243, 208, 0.1);
+  --accent: #22c55e;
+}
+
+.theme-nord {
+  --bg-rail: #1e222a;
+  --bg-sidebar: #252a34;
+  --bg-main: #2e3440;
+  --bg-elevated: #3b4252;
+  --bg-hover: #434c5e;
+  --bg-input: #272c36;
+  --text-primary: #eceff4;
+  --text-secondary: #d8dee9;
+  --text-muted: #8892a4;
+  --border-subtle: rgba(216, 222, 233, 0.1);
+  --accent: #88c0d0;
+}
+
+.theme-paper {
+  --bg-rail: #e8e6e1;
+  --bg-sidebar: #f2f0ec;
+  --bg-main: #fafaf8;
+  --bg-elevated: #ffffff;
+  --bg-hover: #e9e7e2;
+  --bg-input: #ffffff;
+  --text-primary: #18181b;
+  --text-secondary: #3f3f46;
+  --text-muted: #71717a;
+  --border-subtle: rgba(24, 24, 27, 0.1);
+  --accent: #14532d;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2 {
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek scrollbars matching Discord dark/light workspace */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(128, 132, 142, 0.35);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(128, 132, 142, 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
